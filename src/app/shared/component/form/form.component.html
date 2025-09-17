@@ -1,0 +1,62 @@
+<form [formGroup]="stdForm" (ngSubmit)="onSubmit()">
+  <div class="form-group">
+    <label>First Name</label>
+    <input
+      formControlName="name"
+      class="form-control"
+      placeholder="First Name"
+    />
+  </div>
+
+  <div class="form-group">
+    <label>Last Name</label>
+    <input
+      formControlName="lastname"
+      class="form-control"
+      placeholder="Last Name"
+    />
+  </div>
+
+  <div class="form-group">
+    <label>Position</label>
+    <input
+      formControlName="position"
+      class="form-control"
+      placeholder="Position"
+    />
+  </div>
+
+  <div class="form-group">
+    <label>Email</label>
+    <input formControlName="email" class="form-control" placeholder="Email" />
+  </div>
+
+  <div class="form-group">
+    <label>Contact</label>
+    <input
+      formControlName="contact"
+      class="form-control"
+      placeholder="Contact"
+    />
+  </div>
+
+  <div class="form-group">
+    <label>Salary</label>
+    <input
+      type="number"
+      formControlName="salary"
+      class="form-control"
+      placeholder="Salary"
+    />
+  </div>
+
+  <div class="d-flex justify-content-end mt-2">
+    <button
+      class="btn btn-sm btn-primary"
+      type="submit"
+      [disabled]="!stdForm.valid"
+    >
+      {{ isEditMode ? "Update" : "Submit" }}
+    </button>
+  </div>
+</form>
